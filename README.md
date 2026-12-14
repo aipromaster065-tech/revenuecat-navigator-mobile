@@ -39,9 +39,14 @@ not a production Apple or Google in-app purchase integration.
 - Expo Router
 - RevenueCat SDK
 
-## Related Project
+## Live Demos
 
-[RevenueCat Navigator Web](https://revenuecat-journey-compass.aipromaster065.workers.dev)
+- [RevenueCat Navigator Mobile](https://patient-wave-bd51.aipromaster065.workers.dev/)
+- [RevenueCat Navigator Website](https://revenuecat-journey-compass.aipromaster065.workers.dev/)
+
+## Source Code
+
+[View the mobile app on GitHub](https://github.com/aipromaster065-tech/revenuecat-navigator-mobile)
 
 ## Status
 
